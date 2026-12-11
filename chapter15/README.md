@@ -1,4 +1,4 @@
-# 第15章 YOLOモデルのWebアプリ化
+# 第15章 YOLOモデルのWebアプリケーション化
 
 画像をアップロードし、検出結果をブラウザ上に描画するWebアプリです。FastAPIのAPI、HTMLとJavaScriptの画面、Dockerfileを1つの構成にまとめています。
 
@@ -34,7 +34,7 @@ docker build -t yolo-book-app .
 docker run --rm -p 8000:8000 yolo-book-app
 ```
 
-Dockerfileは、Ultralyticsの最新公式イメージを使用します。
+Dockerfileは、Ultralyticsの最新公式イメージを使用します。将来のバージョンで動作しない場合は、Dockerfileの`FROM`行を動作確認済みの`ultralytics/ultralytics:8.4.216`に変更してください。
 
 ## 制限
 

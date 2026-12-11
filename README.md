@@ -81,16 +81,22 @@ Windowsでは、仮想環境の有効化に次のコマンドを使用します�
 .venv\Scripts\activate
 ```
 
+`requirements.txt`は、Ultralyticsの最新版をインストールします。将来のバージョンでサンプルコードが動作しない場合は、動作確認済みのバージョンを指定してインストールしてください。
+
+```bash
+pip install ultralytics==8.4.216
+```
+
 ## 章別サンプル
 
-| 章 | サンプル |
-| --- | --- |
-| 第10章 | [開発環境の構築](chapter10/01_environment_setup.ipynb) |
-| 第11章 | [基本的な推論](chapter11/01_basic_inference.ipynb)、[検出結果の取得と保存](chapter11/02_results_and_export.ipynb)、[バッチ処理と推論速度](chapter11/03_batch_and_speed.ipynb) |
-| 第12章 | [基本的な学習](chapter12/01_basic_training.ipynb)、[学習オプション](chapter12/02_training_options.ipynb)、[学習の再開と実験管理](chapter12/03_resume_and_results.ipynb) |
-| 第13章 | [カスタムデータセットの学習](chapter13/01_custom_dataset_training.ipynb)、[data.yaml](chapter13/data.yaml) |
-| 第14章 | [ベンチマーク](chapter14/01_benchmark.ipynb)、[ONNXとOpenVINO](chapter14/02_onnx_and_openvino.ipynb)、[TensorRT](chapter14/03_tensorrt.ipynb) |
-| 第15章 | [Webアプリ](chapter15/) |
+| 章 | 章タイトル | サンプル |
+| --- | --- | --- |
+| 第10章 | 開発環境の構築 | [開発環境の構築](chapter10/01_environment_setup.ipynb) |
+| 第11章 | 推論の実践 | [基本的な推論](chapter11/01_basic_inference.ipynb)、[検出結果の取得と保存](chapter11/02_results_and_export.ipynb)、[バッチ処理と推論速度](chapter11/03_batch_and_speed.ipynb) |
+| 第12章 | 学習の実践 | [基本的な学習](chapter12/01_basic_training.ipynb)、[学習オプション](chapter12/02_training_options.ipynb)、[学習の再開と実験管理](chapter12/03_resume_and_results.ipynb) |
+| 第13章 | カスタムデータセットでの学習 | [カスタムデータセットの学習](chapter13/01_custom_dataset_training.ipynb)、[data.yaml](chapter13/data.yaml) |
+| 第14章 | モデルのエクスポート | [ベンチマーク](chapter14/01_benchmark.ipynb)、[ONNXとOpenVINO](chapter14/02_onnx_and_openvino.ipynb)、[TensorRT](chapter14/03_tensorrt.ipynb) |
+| 第15章 | YOLOモデルのWebアプリケーション化 | [Webアプリ](chapter15/) |
 
 ## Notebookの使い方
 
